@@ -63,9 +63,12 @@
 โค้ดที่เกี่ยวข้อง: `lib/services/fare_calculator.dart`
 
 ## Screenshots
-
-<img width="673" height="941" alt="Screenshot 2026-12-12 015928" src="https://github.com/user-attachments/assets/082a741c-c4b4-40db-bb0e-57637e25df9c" />
-<img width="671" height="945" alt="Screenshot 2026-12-12 020002" src="https://github.com/user-attachments/assets/1072729e-1a04-49d4-8157-f8d85f115554" />
+<kbd>
+<img width="300" alt="Screenshot 2026-12-12 015928" src="https://github.com/user-attachments/assets/082a741c-c4b4-40db-bb0e-57637e25df9c" />
+</kbd>
+<kbd>
+<img width="300" height="945" alt="Screenshot 2026-12-12 020002" src="https://github.com/user-attachments/assets/1072729e-1a04-49d4-8157-f8d85f115554" />
+   </kbd>
 <img width="671" height="942" alt="Screenshot 2026-12-12 020015" src="https://github.com/user-attachments/assets/d5b644f5-0570-4fd5-9388-83d92251f755" />
 <img width="671" height="944" alt="image" src="https://github.com/user-attachments/assets/52938409-7048-4d7b-ac44-df5565cd1ade" />
 
