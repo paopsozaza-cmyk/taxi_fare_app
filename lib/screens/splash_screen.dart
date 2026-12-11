@@ -8,7 +8,7 @@ import 'home_screen.dart';
 
 // ===== แก้ไขข้อมูลผู้พัฒนาตรงนี้ =====
 const String kDeveloperLabel = 'พัฒนาโดย';
-const String kDeveloperInfo = 'S6952D10006 กิตติเชษฐ์ พิริยพัชรรัฐ';
+const String kDeveloperInfo = 'S6952D10011 พงษ์พิเศษ คลังนิธิประชา';
 const String kProfileImage = 'assets/images/profile.jpg'; // ใส่รูปโปรไฟล์ของคุณใน assets/images/ แล้วแก้ไข path ให้ตรงกัน
 // ====================================
 
