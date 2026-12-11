@@ -65,7 +65,7 @@
 ## Screenshots
 
 <kbd>
-   <img width="300" alt="localhost_54500_(iPhone 16 Pro Max)" src="https://github.com/user-attachments/assets/78503df3-b41e-4f53-aba0-fe6aa9b43a0f" />
+   <img width="300" alt="localhost_54500_(iPhone 16 Pro Max)" src="<img width="671" height="944" alt="image" src="https://github.com/user-attachments/assets/840629a7-bb7a-43cf-bf3b-71f6c5f0e6ce" />
 </kbd>
 &nbsp; &nbsp; &nbsp; &nbsp;
 <kbd><img width="300" alt="localhost_54500_(iPhone 16 Pro Max) (1)" src="https://github.com/user-attachments/assets/87f8ae19-1b5a-4aaf-ad4f-79356a1c4d09" /></kbd>
