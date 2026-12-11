@@ -84,7 +84,7 @@ class _SplashScreenState extends State<SplashScreen> {
               ),
             ),
 
-            // ส่วนล่างหน้าจอ: รูปโปรไฟล์ + ข้อความผู้พัฒนา
+            // ส่วนล่างหน้าจอ
             const _DeveloperFooter(),
             const SizedBox(height: 24),
           ],
