@@ -64,14 +64,8 @@
 
 ## Screenshots
 
-<kbd>
-   <img width="300" alt="localhost_54500_(iPhone 16 Pro Max)" src="<img width="671" height="944" alt="image" src="https://github.com/user-attachments/assets/840629a7-bb7a-43cf-bf3b-71f6c5f0e6ce" />
-</kbd>
-&nbsp; &nbsp; &nbsp; &nbsp;
-<kbd><img width="300" alt="localhost_54500_(iPhone 16 Pro Max) (1)" src="https://github.com/user-attachments/assets/87f8ae19-1b5a-4aaf-ad4f-79356a1c4d09" /></kbd>
+<img width="673" height="941" alt="Screenshot 2026-12-12 015928" src="https://github.com/user-attachments/assets/082a741c-c4b4-40db-bb0e-57637e25df9c" />
+<img width="671" height="945" alt="Screenshot 2026-12-12 020002" src="https://github.com/user-attachments/assets/1072729e-1a04-49d4-8157-f8d85f115554" />
+<img width="671" height="942" alt="Screenshot 2026-12-12 020015" src="https://github.com/user-attachments/assets/d5b644f5-0570-4fd5-9388-83d92251f755" />
+<img width="671" height="944" alt="image" src="https://github.com/user-attachments/assets/52938409-7048-4d7b-ac44-df5565cd1ade" />
 
-<br><br>
-
-<kbd><img width="300" alt="localhost_54500_(iPhone 16 Pro Max) (2)" src="https://github.com/user-attachments/assets/666f5400-4e2b-4760-ba29-39748e2e51ca" /></kbd>
-&nbsp; &nbsp; &nbsp; &nbsp;
-<kbd><img width="300" alt="localhost_54500_(iPhone 16 Pro Max) (3)" src="https://github.com/user-attachments/assets/171beab3-d996-4f71-94a0-d130ee50a75a" /></kbd>
